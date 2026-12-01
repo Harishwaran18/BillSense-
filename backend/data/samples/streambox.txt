@@ -1,0 +1,12 @@
+STREAMBOX
+Subscription Invoice
+Account Number: 5521-9900
+Service Period: 2026-11-01 to 2026-11-30
+
+Plan charges
+Premium 4K streaming plan              1    19.99     19.99
+Extra screen add-on                    1     4.99      4.99
+Cloud DVR storage                      1     9.99      9.99
+Premium channel pack                   1     7.99      7.99
+
+Total Due                                        42.96
