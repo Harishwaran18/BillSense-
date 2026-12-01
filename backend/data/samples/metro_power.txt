@@ -1,0 +1,15 @@
+METRO POWER & LIGHT
+Your Energy Statement
+Account Number: 9912-3341
+Service Period: 2026-09-15 to 2026-10-14
+
+Electric usage
+Residential electric supply           1120    0.11     132.16
+Delivery charge                         1    38.50     38.50
+Paperless billing discount              1    -2.00     -2.00
+Late payment fee                        1     8.75      8.75
+Meter reading fee                       1     4.00      4.00
+State utility tax                       1     5.01      5.01
+
+Subtotal                                        186.42
+Total Due                                       186.42

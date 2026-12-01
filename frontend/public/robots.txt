@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /audits
+Disallow: /alerts
+Disallow: /upload
+Disallow: /settings
